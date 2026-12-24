@@ -1,0 +1,14 @@
+{
+  "pages": [
+    "pages/index/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "小事贴贴",
+    "navigationBarBackgroundColor": "#f6f1e7",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#ebe4d6",
+    "backgroundTextStyle": "light"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}
